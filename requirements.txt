@@ -1,0 +1,1 @@
+lumora-bot @ https://getlumora.pages.dev/developers/packages/lumora_bot-1.1.0-py3-none-any.whl#sha256=1cb96225534e1d41e2be2b49011824405cb35448aaddc87f1aa19fd571688050

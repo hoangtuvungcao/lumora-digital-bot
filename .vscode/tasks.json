@@ -1,0 +1,23 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Lumora: chạy bot trong terminal",
+      "type": "process",
+      "command": "${workspaceFolder}/.venv/bin/python",
+      "args": ["${workspaceFolder}/run_terminal.py"],
+      "options": {"cwd": "${workspaceFolder}"},
+      "presentation": {"reveal": "silent", "panel": "dedicated", "showReuseMessage": false},
+      "problemMatcher": []
+    },
+    {
+      "label": "Lumora: lấy ID admin",
+      "type": "process",
+      "command": "${workspaceFolder}/.venv/bin/python",
+      "args": ["${workspaceFolder}/run_terminal.py", "--bootstrap"],
+      "options": {"cwd": "${workspaceFolder}"},
+      "presentation": {"reveal": "always", "panel": "dedicated", "showReuseMessage": false},
+      "problemMatcher": []
+    }
+  ]
+}
